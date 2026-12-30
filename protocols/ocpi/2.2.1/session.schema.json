@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OCPI 2.2.1 Session subset",
+  "description": "Initial EV PnC adapter subset; not the complete upstream specification.",
+  "type": "object",
+  "properties": {
+    "country_code": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z]{2}$"
+    },
+    "party_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z0-9]{3}$"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 36
+    },
+    "start_date_time": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    },
+    "end_date_time": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    },
+    "kwh": {
+      "type": "number",
+      "minimum": 0
+    },
+    "cdr_token": {
+      "type": "object",
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z]{2}$"
+        },
+        "party_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z0-9]{3}$"
+        },
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "pii": true
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "enum": [
+            "AD_HOC_USER",
+            "APP_USER",
+            "OTHER",
+            "RFID"
+          ]
+        },
+        "contract_id": {
+          "type": "string",
+          "minLength": 1,
+          "pii": true
+        }
+      },
+      "required": [
+        "country_code",
+        "party_id",
+        "uid",
+        "type",
+        "contract_id"
+      ],
+      "additionalProperties": false
+    },
+    "auth_method": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "AUTH_REQUEST",
+        "COMMAND",
+        "WHITELIST"
+      ]
+    },
+    "location_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 36
+    },
+    "currency": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z]{3}$"
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "ACTIVE",
+        "COMPLETED",
+        "INVALID",
+        "PENDING",
+        "RESERVATION"
+      ]
+    },
+    "last_updated": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "country_code",
+    "party_id",
+    "id",
+    "start_date_time",
+    "kwh",
+    "cdr_token",
+    "auth_method",
+    "location_id",
+    "currency",
+    "status",
+    "last_updated"
+  ],
+  "additionalProperties": false
+}

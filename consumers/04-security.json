@@ -1,0 +1,15 @@
+{
+  "consumer": "Security",
+  "contract": "protocols/iso15118/2/authorization.schema.json",
+  "pointer": "",
+  "fields": {
+    "sessionId": "string",
+    "authorizationStatus": "string"
+  },
+  "fixture": {
+    "sessionId": "01020304",
+    "authorizationType": "PlugAndCharge",
+    "emaid": "synthetic",
+    "authorizationStatus": "Approved"
+  }
+}

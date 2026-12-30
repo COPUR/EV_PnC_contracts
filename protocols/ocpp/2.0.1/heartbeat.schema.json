@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OCPP 2.0.1 Heartbeat subset",
+  "description": "Initial EV PnC adapter subset; not the complete upstream specification.",
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string",
+      "const": "Heartbeat"
+    },
+    "request": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "properties": {
+        "currentTime": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "currentTime"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "action",
+    "request",
+    "response"
+  ],
+  "additionalProperties": false
+}

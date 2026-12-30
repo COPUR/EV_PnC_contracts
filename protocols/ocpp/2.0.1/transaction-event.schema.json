@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OCPP 2.0.1 TransactionEvent subset",
+  "description": "Initial EV PnC adapter subset; not the complete upstream specification.",
+  "type": "object",
+  "properties": {
+    "eventType": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "Started",
+        "Updated",
+        "Ended"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    },
+    "triggerReason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seqNo": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "transactionInfo": {
+      "type": "object",
+      "properties": {
+        "transactionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 36
+        }
+      },
+      "required": [
+        "transactionId"
+      ],
+      "additionalProperties": false
+    },
+    "idToken": {
+      "type": "object",
+      "properties": {
+        "idToken": {
+          "type": "string",
+          "minLength": 1,
+          "pii": true
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "idToken",
+        "type"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "eventType",
+    "timestamp",
+    "triggerReason",
+    "seqNo",
+    "transactionInfo"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Foreign exchange rate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["base", "quote", "rate", "effectiveAt"],
+  "properties": {
+    "base": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "quote": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "rate": {"type": "string", "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"},
+    "effectiveAt": {"type": "string", "format": "date-time"}
+  }
+}

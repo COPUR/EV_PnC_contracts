@@ -1,0 +1,10 @@
+{
+  "consumer": "Consent",
+  "contract": "kernel/identifiers.schema.json",
+  "pointer": "",
+  "fields": {},
+  "fixture": {
+    "sessionId": "session-1",
+    "emaid": "synthetic"
+  }
+}

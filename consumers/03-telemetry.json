@@ -1,0 +1,19 @@
+{
+  "consumer": "Telemetry",
+  "contract": "protocols/ocpp/2.0.1/transaction-event.schema.json",
+  "pointer": "",
+  "fields": {
+    "eventType": "string",
+    "seqNo": "integer",
+    "transactionInfo.transactionId": "string"
+  },
+  "fixture": {
+    "eventType": "Started",
+    "timestamp": "2026-01-01T00:00:00Z",
+    "triggerReason": "CablePluggedIn",
+    "seqNo": 0,
+    "transactionInfo": {
+      "transactionId": "tx-1"
+    }
+  }
+}

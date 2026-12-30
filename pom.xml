@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.evpnc</groupId>
+  <artifactId>ev-pnc-contracts</artifactId>
+  <version>0.1.0</version>
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>25</maven.compiler.release>
+  </properties>
+  <build><resources>
+    <resource>
+      <directory>.</directory>
+      <includes>
+        <include>kernel/**</include>
+        <include>protocols/**</include>
+        <include>openapi/**</include>
+        <include>asyncapi/**</include>
+        <include>VERSION</include>
+      </includes>
+    </resource>
+  </resources></build>
+</project>

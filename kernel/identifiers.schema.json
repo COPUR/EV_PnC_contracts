@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared identifiers",
+  "type": "object",
+  "properties": {
+    "sessionId": {"type": "string", "minLength": 1},
+    "emaid": {"type": "string", "minLength": 1, "pii": true},
+    "vin": {"type": "string", "pattern": "^[A-HJ-NPR-Z0-9]{17}$", "pii": true}
+  }
+}

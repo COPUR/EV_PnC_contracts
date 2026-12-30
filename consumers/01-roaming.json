@@ -1,0 +1,30 @@
+{
+  "consumer": "Roaming",
+  "contract": "protocols/ocpi/2.2.1/session.schema.json",
+  "pointer": "",
+  "fields": {
+    "id": "string",
+    "kwh": "number",
+    "cdr_token.contract_id": "string",
+    "status": "string"
+  },
+  "fixture": {
+    "country_code": "AA",
+    "party_id": "TST",
+    "id": "session-1",
+    "start_date_time": "2026-01-01T00:00:00Z",
+    "kwh": 1.5,
+    "cdr_token": {
+      "country_code": "AA",
+      "party_id": "TST",
+      "uid": "synthetic",
+      "type": "RFID",
+      "contract_id": "synthetic"
+    },
+    "auth_method": "WHITELIST",
+    "location_id": "location-1",
+    "currency": "EUR",
+    "status": "ACTIVE",
+    "last_updated": "2026-01-01T00:00:00Z"
+  }
+}

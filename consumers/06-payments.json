@@ -1,0 +1,23 @@
+{
+  "consumer": "Payments",
+  "contract": "asyncapi/context-events-v1.json",
+  "pointer": "#/components/schemas/InvoiceIssued",
+  "fields": {
+    "eventId": "string",
+    "invoice.invoiceId": "string"
+  },
+  "fixture": {
+    "eventId": "event-1",
+    "type": "invoicing.invoice-issued",
+    "occurredAt": "2026-01-01T00:00:00Z",
+    "invoice": {
+      "invoiceId": "invoice-1",
+      "sessionId": "session-1",
+      "total": {
+        "amount": "10.00",
+        "currency": "EUR"
+      },
+      "status": "ISSUED"
+    }
+  }
+}

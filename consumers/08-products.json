@@ -1,0 +1,13 @@
+{
+  "consumer": "Products",
+  "contract": "kernel/money.schema.json",
+  "pointer": "",
+  "fields": {
+    "amount": "string",
+    "currency": "string"
+  },
+  "fixture": {
+    "amount": "2.50",
+    "currency": "EUR"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "consumer": "Payments",
+  "contract": "openapi/invoicing-v1.json",
+  "pointer": "#/components/schemas/Invoice",
+  "fields": {
+    "invoiceId": "string",
+    "total.amount": "string",
+    "total.currency": "string"
+  },
+  "fixture": {
+    "invoiceId": "invoice-1",
+    "sessionId": "session-1",
+    "total": {
+      "amount": "10.00",
+      "currency": "EUR"
+    },
+    "status": "ISSUED"
+  }
+}

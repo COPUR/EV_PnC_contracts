@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISO 15118-2 internal authorization adapter subset",
+  "description": "Initial EV PnC adapter subset; not the complete upstream specification.",
+  "type": "object",
+  "properties": {
+    "sessionId": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^([0-9A-Fa-f]{2}){1,8}$"
+    },
+    "authorizationType": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "ExternalPayment",
+        "PlugAndCharge"
+      ]
+    },
+    "emaid": {
+      "type": "string",
+      "minLength": 1,
+      "pii": true
+    },
+    "certificateFingerprint": {
+      "type": "string",
+      "minLength": 1,
+      "pii": true
+    },
+    "authorizationStatus": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "Pending",
+        "Approved",
+        "Rejected"
+      ]
+    }
+  },
+  "required": [
+    "sessionId",
+    "authorizationType",
+    "authorizationStatus"
+  ],
+  "additionalProperties": false
+}

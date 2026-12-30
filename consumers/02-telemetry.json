@@ -1,0 +1,15 @@
+{
+  "consumer": "Telemetry",
+  "contract": "protocols/ocpp/2.0.1/heartbeat.schema.json",
+  "pointer": "",
+  "fields": {
+    "response.currentTime": "string"
+  },
+  "fixture": {
+    "action": "Heartbeat",
+    "request": {},
+    "response": {
+      "currentTime": "2026-01-01T00:00:00Z"
+    }
+  }
+}

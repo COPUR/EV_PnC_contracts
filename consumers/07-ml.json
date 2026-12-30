@@ -1,0 +1,19 @@
+{
+  "consumer": "ML",
+  "contract": "asyncapi/context-events-v1.json",
+  "pointer": "#/components/schemas/Telemetry",
+  "fields": {
+    "eventId": "string",
+    "sampleCount": "integer",
+    "totalEnergyKwh": "number"
+  },
+  "fixture": {
+    "eventId": "event-2",
+    "type": "telemetry.anonymized",
+    "occurredAt": "2026-01-01T00:00:00Z",
+    "bucketStart": "2026-01-01T00:00:00Z",
+    "sampleCount": 10,
+    "totalEnergyKwh": 12.5
+  },
+  "forbidPersonalData": true
+}

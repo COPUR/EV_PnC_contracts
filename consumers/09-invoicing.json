@@ -1,0 +1,16 @@
+{
+  "consumer": "Invoicing",
+  "contract": "kernel/fx-rate.schema.json",
+  "pointer": "",
+  "fields": {
+    "base": "string",
+    "quote": "string",
+    "rate": "string"
+  },
+  "fixture": {
+    "base": "EUR",
+    "quote": "USD",
+    "rate": "1.10",
+    "effectiveAt": "2026-01-01T00:00:00Z"
+  }
+}
