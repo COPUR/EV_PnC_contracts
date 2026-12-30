@@ -1,0 +1,25 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    uses: COPUR/EV_PNC_infra-modules/.github/workflows/reusable-context-ci.yml@e1d2c25333a82788a2862a9d2f7883d81efeeb47
+    with:
+      profile: contracts
+      tools-ref: e1d2c25333a82788a2862a9d2f7883d81efeeb47
+      contract-test-command: go -C tools test ./contracts/...
+
+  release:
+    needs: verify
+    permissions:
+      contents: write
+    uses: COPUR/EV_PNC_infra-modules/.github/workflows/reusable-context-release.yml@e1d2c25333a82788a2862a9d2f7883d81efeeb47
+    with:
+      profile: contracts
+      tools-ref: e1d2c25333a82788a2862a9d2f7883d81efeeb47
